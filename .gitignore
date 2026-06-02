@@ -1,0 +1,20 @@
+# Executável compilado
+/gerenciador
+
+# Estado de layout do Dear ImGui (gerado em runtime)
+imgui.ini
+
+# Dear ImGui é baixado por "make setup"
+/include/imgui/
+
+# Diretórios de build / objetos
+*.o
+*.obj
+/build/
+
+# Editor / SO
+.claude/
+.vscode/
+.idea/
+*.swp
+.DS_Store
